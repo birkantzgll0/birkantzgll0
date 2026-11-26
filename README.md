@@ -19,9 +19,9 @@ I built an extension that lets viewers read subtitles in two languages, look up 
 
 ## 🤝 Team
 
-| [<img src="https://github.com/sinanenes443-pixel.png" width="100px;"/><br /><sub><b>@sinanenes443-pixel</b></sub>](https://github.com/sinanenes443-pixel)<br />Developer | [<img src="https://github.com/birkantzgll0.png" width="100px;"/><br /><sub><b>Birkan Tazegül</b></sub>](https://github.com/birkantzgll0)<br />Contributor |
+| [<img src="https://github.com/sinanenes443-pixel.png" width="100px;"/><br /><sub><b>@sinanenes443-pixel</b></sub>](https://github.com/sinanenes443-pixel)<br /><b>Developer</b> | [<img src="https://github.com/birkantzgll0.png" width="100px;"/><br /><sub><b>Birkan Tazegül</b></sub>](https://github.com/birkantzgll0)<br /><b>Contributor</b> |
 | :---: | :---: |
-Dynamic Frontend & Full-Stack Developer driven by interactive UI design, continuous testing, and thorough architectural research. Focused on crafting precise, performant digital experiences through continuous experimentation and clean code
+| Dynamic Full-Stack & System Developer focused on core application architecture, backend logic, and scalable interactive solutions. | Frontend Architecture & UX Optimization. Focused on interface logic, feature testing, research, and performance tuning. |
 
 ## Work with me
 
