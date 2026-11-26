@@ -16,6 +16,12 @@ I built an extension that lets viewers read subtitles in two languages, look up 
 
 **Built with** JavaScript, Chrome Manifest V3, and HTML5 video tracks. [Explore the source and installation guide](https://github.com/birkantzgll0/dual-subtitles-extension)
 
+
+## 🤝 Team
+
+| [<img src="https://github.com/sinanenes443-pixel.png" width="100px;"/><br /><sub><b>@sinanenes443-pixel</b></sub>](https://github.com/sinanenes443-pixel)<br />Developer | [<img src="https://github.com/birkantzgll0.png" width="100px;"/><br /><sub><b>Birkan Tazegül</b></sub>](https://github.com/birkantzgll0)<br />Contributor |
+| :---: | :---: |
+
 ## Work with me
 
 If you’re hiring for a software development role, I’d like to hear what your team is building. For freelance work, tell me what you’d like the tool to do and which platform it needs to run on. [Email me](mailto:birkantzgll0@gmail.com)
