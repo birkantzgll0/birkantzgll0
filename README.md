@@ -1,46 +1,21 @@
-# Hi there, I'm Birkan Tazegül 👋
+# Birkan Tazegül
 
-🎓 **Management Information Systems Student** at Akdeniz University  
-🎮 **Game Developer** & **AI Tech Enthusiast**
+I build desktop apps and browser extensions, and I study Management Information Systems at Akdeniz University. I'm open to software development roles and freelance projects, particularly desktop tools, browser extensions, and API integrations.
 
----
+## Selected projects
 
-### 🚀 About Me
+### BMO Desk · Windows desktop companion
 
-- 🎓 Currently pursuing a Bachelor's degree in **Management Information Systems**.
-- 🛠️ Passionate about **Game Development** and integrating **Generative AI** into modern applications.
-- 📱 Exploring innovative approaches in **AI-driven Mobile & Web Applications**.
-- ⚡ Always eager to learn new technologies, design clean code, and build impactful projects.
+I built two animated 3D characters that live on friends’ desktops. Pressing a button on a character controls Spotify. Sharing a room code connects the two desktops for chat, and throwing a character off one screen sends it to the other. I used Three.js for the characters and WebRTC for the connection. To make throws work across different monitor sizes, I send position and velocity relative to each screen’s dimensions.
 
----
+**Built with** JavaScript, Electron, Three.js, PeerJS, and the Spotify Web API. Private project.
 
-### 🛠️ Tech Stack & Tools
+### Dual Subtitle Master · Browser extension for language learners
 
-**Languages & Frameworks:**  
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+I built an extension that lets viewers read subtitles in two languages, look up a word, and save it with the sentence they heard. Saved words can be exported as a CSV for practice. Translation is opt-in, and the extension checks that preference in its background service before sending text to Google Translate.
 
-**IDEs & Tools:**  
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6.svg?style=for-the-badge&logo=apache-netbeans&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+**Built with** JavaScript, Chrome Manifest V3, and HTML5 video tracks. [Explore the source and installation guide](https://github.com/birkantzgll0/dual-subtitles-extension)
 
----
+## Work with me
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=birkantzgll0&show_icons=true&theme=tokyonight&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=birkantzgll0&layout=compact&theme=tokyonight" width="48%" />
-</p>
-
----
-
-### 📬 Get in Touch
-
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:birkantzgll0@gmail.com)
-
----
-
-> *"Continuous learning and building step by step."*
+If you’re hiring for a software development role, I’d like to hear what your team is building. For freelance work, tell me what you’d like the tool to do and which platform it needs to run on. [Email me](mailto:birkantzgll0@gmail.com)
